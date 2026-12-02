@@ -130,28 +130,21 @@ A curated list of the best open-source AI model gateways & governance platforms,
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The **AI Gateway & Governance** sector is estimated at **$0.88 billion to $4.8 billion** (depending on whether pure-play enterprise AI gateways or broader edge/inference routing infrastructure are included), growing at a **20%–29% CAGR**. The market exhibits a **hybrid structure**: **moderately to highly fragmented** at the developer and specialist startup layer (with many open-source and point-solution routers competing), while **increasingly concentrated** at the enterprise and cloud-native layer as hyperscalers (AWS, Microsoft, Google) and major infrastructure platforms bundle gateway, security, and governance capabilities.
 
-* [Databricks Mosaic AI Gateway](https://databricks.com) - Enterprise governance service inside Databricks providing centralized credential management, rate limiting, usage tracking, payload logging, and guardrails across foundation models.
-
-* [Portkey Cloud](https://portkey.ai) - Managed enterprise AI gateway and observability platform offering SOC2/HIPAA compliance, prompt management, virtual keys, and automated fallbacks.
-
-* [Helicone Cloud](https://helicone.ai) - Hosted AI gateway and LLM observability suite delivering real-time cost tracking, semantic caching, rate limiting, and request replay.
-
-* [Cloudflare AI Gateway](https://cloudflare.com) - Global edge AI proxy providing caching, rate limiting, request logging, dynamic model routing, and DLP guardrails across AI providers.
-
-* [Kong Konnect AI Gateway](https://konghq.com) - Enterprise SaaS API and AI governance platform offering multi-LLM routing, token rate limiting, PII sanitization, and centralized compliance policies.
-
-* [OpenRouter](https://openrouter.ai) - Unified cloud model router and marketplace giving developers access to hundreds of commercial and open-weights LLMs through a single API with automatic provider failover.
-
-* [Martian](https://withmartian.com) - Intelligent cloud model router dynamically selecting the optimal LLM for every prompt in real time based on cost, latency, and quality benchmarks.
-
-* [Unify](https://unify.ai) - Managed LLM routing and benchmarking platform that automatically directs requests to the best model and provider for your quality and speed targets.
-
-* [Keywords AI](https://keywordsai.co) - Unified LLM gateway and observability platform enabling teams to route across 250+ models, track token spend, and run production evaluations.
-
-* [AWS Bedrock Guardrails & Model Invocation Logging](https://amazon.com) - Managed cloud governance layer enforcing content filters, denied topics, PII redaction, and CloudWatch audit logging across foundation models.
-
-* [Azure AI Content Safety & API Management GenAI Gateway](https://microsoft.com) - Enterprise Azure governance solution combining token-limit policies, semantic caching, load balancing, and real-time harm filtering.
-
-* [Google Cloud Apigee AI Gateway & Model Armor](https://google.com) - Enterprise API management and AI security gateway protecting LLM endpoints against prompt injection, jailbreaks, and sensitive data leaks.
+| Product | Description | Pricing (Starting Paid Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Google Cloud Apigee AI Gateway & Model Armor](https://google.com) | Enterprise API management and AI security gateway protecting LLM endpoints against prompt injection, jailbreaks, and sensitive data leaks. | Model Armor: $0.10–$1.50 per 1M tokens; Apigee: pay-as-you-go per proxy/hour | Model Armor: 2M tokens/month free forever; Apigee: 60-day free evaluation trial | ~$3.6T–$4.1T market cap ($400B+ annual revenue, Alphabet Inc.) |
+| [Azure AI Content Safety & API Management GenAI Gateway](https://microsoft.com) | Enterprise Azure governance solution combining token-limit policies, semantic caching, load balancing, and real-time harm filtering. | $150/month (APIM Basic v2) or $500/month (dedicated AI Gateway, 10M reqs) | 10,000 free AI Gateway requests/month; APIM Consumption tier: 1M calls/month free | ~$3.5T market cap ($331.8B FY26 revenue, Microsoft) |
+| [AWS Bedrock Guardrails & Model Invocation Logging](https://amazon.com) | Managed cloud governance layer enforcing content filters, denied topics, PII redaction, and CloudWatch audit logging across foundation models. | $0.10–$0.15 per 1,000 text units (1,000 chars each) | No permanent free tier; new AWS accounts receive $100–$200 promotional credits | ~$2.8T market cap ($797.4B TTM revenue, Amazon) |
+| [Databricks Mosaic AI Gateway](https://databricks.com) | Enterprise governance service inside Databricks providing centralized credential management, rate limiting, usage tracking, payload logging, and guardrails across foundation models. | $0.10 per GB payload logging + DBU compute rates | No permanent free tier; free trial / PoC credits via AWS, Azure, or GCP | $190B valuation ($7B+ revenue run-rate) |
+| [Cloudflare AI Gateway](https://cloudflare.com) | Global edge AI proxy providing caching, rate limiting, request logging, dynamic model routing, and DLP guardrails across AI providers. | Workers Paid from $5/month for higher logging & compute | Free forever on base plan, capped at 100,000 persistent logs | ~$100B–$119B market cap (Cloudflare) |
+| [Kong Konnect AI Gateway](https://konghq.com) | Enterprise SaaS API and AI governance platform offering multi-LLM routing, token rate limiting, PII sanitization, and centralized compliance policies. | $25/month (serverless control plane) / $200/month (hybrid) + usage | Free forever self-hosted Kong Gateway OSS (no GUI, RBAC, or AI Gateway plugins) | $2B valuation ($100M+ ARR) |
+| [OpenRouter](https://openrouter.ai) | Unified cloud model router and marketplace giving developers access to hundreds of commercial and open-weights LLMs through a single API with automatic provider failover. | 5.5% platform fee ($0.80 min) on credit purchases; 0% token markup | Free forever on `:free` models: 20 RPM, 50 RPD (1,000 RPD after $10 lifetime credits) | $1.3B Series B valuation ($140M–$160M ARR) |
+| [Martian](https://withmartian.com) | Intelligent cloud model router dynamically selecting the optimal LLM for every prompt in real time based on cost, latency, and quality benchmarks. | Usage-based routing fee per 1M tokens routed + underlying model costs | Limited free developer tier (a few thousand free requests to test routing) | ~$1.3B projected valuation tier ($18M–$32M raised) |
+| [Unify](https://unify.ai) | Managed LLM routing and benchmarking platform that automatically directs requests to the best model and provider for your quality and speed targets. | $20–$60+/seat/month (Base/Pro) + credit/token consumption | Free forever tier with limited monthly credits and seats | $260M valuation ($40M Series B) |
+| [Portkey Cloud](https://portkey.ai) | Managed enterprise AI gateway and observability platform offering SOC2/HIPAA compliance, prompt management, virtual keys, and automated fallbacks. | $49/month (Production, 100,000 logs; ~$9 per extra 100k logs) | Free forever (Dev): 10,000 recorded logs/requests per month | $1M–$5M+ est. ARR (private venture-backed) |
+| [Keywords AI](https://keywordsai.co) | Unified LLM gateway and observability platform enabling teams to route across 250+ models, track token spend, and run production evaluations. | Freemium / usage-based with 0% markup on standard gateway usage | Free forever entry tier for developer routing and basic logging | $5.5M+ raised ($5M Seed + $500K pre-seed; YC W24) |
+| [Helicone Cloud](https://helicone.ai) | Hosted AI gateway and LLM observability suite delivering real-time cost tracking, semantic caching, rate limiting, and request replay. | $79/month (Pro) + usage; $799+/month (Team) | Free forever (Hobby): 10,000 requests/month, 1 GB storage, 1 seat, 7-day retention | ~$1M–$1.5M raised (<$1M est. ARR; YC W23) |
