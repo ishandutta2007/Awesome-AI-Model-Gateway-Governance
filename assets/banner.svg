@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome AI Model Gateway and Governance Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Animated Orbs (Background) -->
+  <circle cx="220" cy="80" r="180" fill="url(#orbBlue)">
+    <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="240" r="200" fill="url(#orbPurple)">
+    <animate attributeName="cx" values="980;940;980" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="7s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Gateway Routing Lines (Background) -->
+  <path d="M 40 270 Q 300 220 600 260 T 1160 250" fill="none" stroke="url(#lineGrad)" stroke-width="2" stroke-dasharray="10 10">
+    <animate attributeName="stroke-dashoffset" values="200;0" dur="8s" repeatCount="indefinite" />
+  </path>
+  <path d="M 40 50 Q 350 90 650 55 T 1160 65" fill="none" stroke="url(#lineGrad)" stroke-width="1.5" stroke-dasharray="8 12">
+    <animate attributeName="stroke-dashoffset" values="0;200" dur="10s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Foreground Text Backdrop for Guaranteed Readability -->
+  <rect x="90" y="62" width="1020" height="196" rx="14" fill="#090d16" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+    Awesome AI Model Gateway &amp; Governance
+  </text>
+
+  <text x="600" y="182" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+    Curated Open-Source &amp; SaaS LLM Proxies, Guardrails, Routing &amp; FinOps
+  </text>
+
+  <!-- Foreground Feature Pills -->
+  <g transform="translate(275, 206)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="145" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text x="72.5" y="20" text-anchor="middle" fill="#38bdf8">Unified LLM Proxy</text>
+
+    <rect x="165" y="0" width="150" height="30" rx="15" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.5" />
+    <text x="240" y="20" text-anchor="middle" fill="#d8b4fe">AI Guardrails &amp; PII</text>
+
+    <rect x="335" y="0" width="150" height="30" rx="15" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5" />
+    <text x="410" y="20" text-anchor="middle" fill="#6ee7b7">Semantic Caching</text>
+
+    <rect x="505" y="0" width="145" height="30" rx="15" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.5" />
+    <text x="577.5" y="20" text-anchor="middle" fill="#fde68a">FinOps &amp; Governance</text>
+  </g>
+</svg>
